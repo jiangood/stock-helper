@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T02:43:43.492Z",
-  "marketDate": "2026-11-13",
+  "updatedAt": "2026-12-03T09:14:28.431Z",
+  "marketDate": "2026-12-03",
   "totalMax": 32,
   "weights": {
     "owner": 10,
@@ -46,28 +46,28 @@
         "focus": 6.5,
         "profit": 2,
         "consolidation": 4,
-        "bottom": 8.3,
-        "volume": 3.4
+        "bottom": 8.1,
+        "volume": 2.8
       },
-      "points": 36.5,
+      "points": 36,
       "max": 65,
-      "percent": 56.2,
+      "percent": 55.4,
       "complete": true,
-      "band": "mid",
+      "band": "high",
       "metrics": {
         "ownerType": "province",
         "owner": "山东省人民政府国有资产监督管理委员会",
-        "capYi": 119,
+        "capYi": 115,
         "mainRatio": 0.502,
         "mainItem": "化工板块",
         "profitYoy": -3905.6,
         "priorProfitYoy": 106.1,
-        "boxHeight": 0.578,
-        "months": 7,
-        "position": 0.21,
-        "pAll": 34.5,
-        "p52": 0.7,
-        "volRatio": 1.42
+        "boxHeight": 0.645,
+        "months": 8,
+        "position": 0.228,
+        "pAll": 33.3,
+        "p52": 6.9,
+        "volRatio": 1.27
       }
     },
     "sh688707": {
@@ -76,29 +76,29 @@
         "cap": 10,
         "focus": 10,
         "profit": 2,
-        "consolidation": 5,
-        "bottom": 9.6,
-        "volume": 3.8
+        "consolidation": 4,
+        "bottom": 9.3,
+        "volume": 2.1
       },
-      "points": 45.2,
+      "points": 43,
       "max": 65,
-      "percent": 69.5,
+      "percent": 66.2,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国电子信息产业集团有限公司",
-        "capYi": 48,
+        "capYi": 45,
         "mainRatio": 0.937,
         "mainItem": "正极材料",
         "profitYoy": 16.7,
         "priorProfitYoy": -647,
-        "boxHeight": 1.364,
-        "months": 35,
-        "position": 0.056,
+        "boxHeight": 0.91,
+        "months": 8,
+        "position": 0.082,
         "pAll": 6.3,
-        "p52": 4.4,
-        "volRatio": 1.51
+        "p52": 11.2,
+        "volRatio": 1.09
       }
     },
     "sz002100": {
@@ -107,29 +107,29 @@
         "cap": 6.5,
         "focus": 4.7,
         "profit": 3,
-        "consolidation": 4,
+        "consolidation": 4.3,
         "bottom": 4,
         "volume": 1
       },
-      "points": 30.9,
+      "points": 31.3,
       "max": 65,
-      "percent": 47.5,
+      "percent": 48.2,
       "complete": true,
       "band": "high",
       "metrics": {
         "ownerType": "province",
         "owner": "新疆生产建设兵团国有资产经营有限责任公司",
-        "capYi": 117,
+        "capYi": 105,
         "mainRatio": 0.324,
         "mainItem": "生猪养殖产业链收入",
         "profitYoy": -73,
         "priorProfitYoy": 140.6,
-        "boxHeight": 0.47,
-        "months": 0,
-        "position": 0.979,
-        "pAll": 100,
-        "p52": 94.9,
-        "volRatio": 0.83
+        "boxHeight": 0.347,
+        "months": 8,
+        "position": 0.791,
+        "pAll": 87.9,
+        "p52": 65.9,
+        "volRatio": 0.84
       }
     },
     "sh601118": {
@@ -139,8 +139,8 @@
         "focus": 10,
         "profit": 2,
         "consolidation": 4,
-        "bottom": 6.8,
-        "volume": 8
+        "bottom": 6.6,
+        "volume": 8.2
       },
       "points": 40.8,
       "max": 65,
@@ -150,17 +150,17 @@
       "metrics": {
         "ownerType": "province",
         "owner": "海南省国有资产监督管理委员会",
-        "capYi": 233,
+        "capYi": 236,
         "mainRatio": 0.943,
         "mainItem": "橡胶产品销售",
         "profitYoy": -58.4,
         "priorProfitYoy": 36.5,
         "boxHeight": 0.883,
-        "months": 9,
-        "position": 0.388,
-        "pAll": 50,
-        "p52": 22,
-        "volRatio": 2.53
+        "months": 10,
+        "position": 0.406,
+        "pAll": 51.9,
+        "p52": 23.8,
+        "volRatio": 2.58
       }
     },
     "sz300034": {
@@ -170,28 +170,28 @@
         "focus": 7.5,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 6.9,
-        "volume": 1
+        "bottom": 6.7,
+        "volume": 0.5
       },
-      "points": 36.5,
+      "points": 36.1,
       "max": 65,
-      "percent": 56.2,
+      "percent": 55.5,
       "complete": true,
-      "band": "mid",
+      "band": "high",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 107,
+        "capYi": 100,
         "mainRatio": 0.596,
         "mainItem": "铸造合金制品",
         "profitYoy": -70.7,
         "priorProfitYoy": -24.9,
-        "boxHeight": 0.845,
-        "months": 9,
-        "position": 0.373,
-        "pAll": 60.7,
-        "p52": 2.1,
-        "volRatio": 0.84
+        "boxHeight": 0.953,
+        "months": 10,
+        "position": 0.39,
+        "pAll": 58.4,
+        "p52": 9.8,
+        "volRatio": 0.73
       }
     },
     "sh603977": {
@@ -201,28 +201,28 @@
         "focus": 4.5,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 6.7,
-        "volume": 2.2
+        "bottom": 5.4,
+        "volume": 1.2
       },
-      "points": 40.9,
+      "points": 39.2,
       "max": 65,
-      "percent": 62.9,
+      "percent": 60.3,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "江西省国有资产监督管理委员会",
-        "capYi": 60,
+        "capYi": 64,
         "mainRatio": 0.304,
         "mainItem": "工业包装炸药",
         "profitYoy": 55.6,
         "priorProfitYoy": -48.6,
         "boxHeight": 0.839,
-        "months": 8,
-        "position": 0.397,
-        "pAll": 64.4,
-        "p52": 2.7,
-        "volRatio": 1.12
+        "months": 9,
+        "position": 0.536,
+        "pAll": 73.1,
+        "p52": 24.4,
+        "volRatio": 0.88
       }
     },
     "sz002783": {
@@ -231,13 +231,13 @@
         "cap": 10,
         "focus": 4.4,
         "profit": 3,
-        "consolidation": 6.3,
-        "bottom": 9,
-        "volume": 0.4
+        "consolidation": 4,
+        "bottom": 8.6,
+        "volume": 0.2
       },
-      "points": 39.7,
+      "points": 37.1,
       "max": 65,
-      "percent": 61.1,
+      "percent": 57.1,
       "complete": true,
       "band": "mid",
       "metrics": {
@@ -248,12 +248,12 @@
         "mainItem": "爆破服务",
         "profitYoy": -30.9,
         "priorProfitYoy": 0,
-        "boxHeight": 0.641,
-        "months": 35,
-        "position": 0.118,
-        "pAll": 9.8,
-        "p52": 14.7,
-        "volRatio": 0.7
+        "boxHeight": 0.515,
+        "months": 10,
+        "position": 0.167,
+        "pAll": 12,
+        "p52": 23.8,
+        "volRatio": 0.66
       }
     },
     "sz000928": {
@@ -262,29 +262,29 @@
         "cap": 10,
         "focus": 10,
         "profit": 3,
-        "consolidation": 4.3,
-        "bottom": 7.5,
-        "volume": 0.2
+        "consolidation": 4.6,
+        "bottom": 8.9,
+        "volume": 0.1
       },
-      "points": 42,
+      "points": 43.4,
       "max": 65,
-      "percent": 64.6,
+      "percent": 66.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 79,
+        "capYi": 74,
         "mainRatio": 0.891,
         "mainItem": "工程总承包",
         "profitYoy": -34.4,
         "priorProfitYoy": 19,
         "boxHeight": 0.384,
-        "months": 9,
-        "position": 0.303,
-        "pAll": 30.3,
-        "p52": 30.3,
-        "volRatio": 0.66
+        "months": 10,
+        "position": 0.132,
+        "pAll": 12.1,
+        "p52": 14.7,
+        "volRatio": 0.62
       }
     },
     "sz002136": {
@@ -294,28 +294,28 @@
         "focus": 7,
         "profit": 2,
         "consolidation": 4,
-        "bottom": 7.3,
-        "volume": 1.6
+        "bottom": 7.1,
+        "volume": 1.1
       },
-      "points": 35.7,
+      "points": 35.3,
       "max": 65,
-      "percent": 54.9,
+      "percent": 54.3,
       "complete": true,
       "band": "high",
       "metrics": {
         "ownerType": "city",
         "owner": "烟台市人民政府国有资产监督管理委员会",
-        "capYi": 22,
+        "capYi": 21,
         "mainRatio": 0.551,
         "mainItem": "钛白粉",
         "profitYoy": -554.3,
         "priorProfitYoy": -72.7,
         "boxHeight": 0.705,
-        "months": 7,
-        "position": 0.323,
-        "pAll": 51.1,
-        "p52": 4.2,
-        "volRatio": 0.98
+        "months": 8,
+        "position": 0.344,
+        "pAll": 47,
+        "p52": 15.4,
+        "volRatio": 0.86
       }
     },
     "sz000707": {
@@ -325,28 +325,28 @@
         "focus": 10,
         "profit": 2,
         "consolidation": 5,
-        "bottom": 8.6,
-        "volume": 1.1
+        "bottom": 8.4,
+        "volume": 2.1
       },
-      "points": 42.2,
+      "points": 42.6,
       "max": 65,
-      "percent": 64.9,
+      "percent": 65.5,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "湖北省人民政府国有资产监督管理委员会",
-        "capYi": 24,
+        "capYi": 23,
         "mainRatio": 0.984,
         "mainItem": "联碱及其他化工产品",
         "profitYoy": -160.5,
         "priorProfitYoy": -62.2,
-        "boxHeight": 0.902,
-        "months": 26,
-        "position": 0.174,
-        "pAll": 25.8,
-        "p52": 4.7,
-        "volRatio": 0.86
+        "boxHeight": 1,
+        "months": 27,
+        "position": 0.198,
+        "pAll": 24.6,
+        "p52": 12.6,
+        "volRatio": 1.1
       }
     },
     "sh600500": {
@@ -356,28 +356,28 @@
         "focus": 5.8,
         "profit": 2,
         "consolidation": 4,
-        "bottom": 9.2,
+        "bottom": 8.6,
         "volume": 9
       },
-      "points": 40.5,
+      "points": 39.9,
       "max": 65,
-      "percent": 62.3,
+      "percent": 61.4,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 144,
+        "capYi": 155,
         "mainRatio": 0.427,
         "mainItem": "中间体及高性能材料",
         "profitYoy": 43.1,
         "priorProfitYoy": -58.6,
         "boxHeight": 1.244,
-        "months": 5,
-        "position": 0.1,
-        "pAll": 13.8,
-        "p52": 4.3,
-        "volRatio": 5.53
+        "months": 6,
+        "position": 0.173,
+        "pAll": 21.7,
+        "p52": 10.8,
+        "volRatio": 4.57
       }
     },
     "sz000731": {
@@ -387,28 +387,28 @@
         "focus": 4.1,
         "profit": 2,
         "consolidation": 4,
-        "bottom": 6.5,
-        "volume": 2.6
+        "bottom": 6.4,
+        "volume": 2.5
       },
-      "points": 35.5,
+      "points": 35.4,
       "max": 65,
-      "percent": 54.6,
+      "percent": 54.5,
       "complete": true,
       "band": "high",
       "metrics": {
         "ownerType": "central",
         "owner": "中国石油化工集团有限公司",
-        "capYi": 34,
+        "capYi": 35,
         "mainRatio": 0.259,
         "mainItem": "天然气供应",
         "profitYoy": -176,
         "priorProfitYoy": -35.6,
         "boxHeight": 0.56,
-        "months": 2,
-        "position": 0.412,
-        "pAll": 46.3,
-        "p52": 33.7,
-        "volRatio": 1.23
+        "months": 3,
+        "position": 0.425,
+        "pAll": 46.7,
+        "p52": 36.2,
+        "volRatio": 1.21
       }
     },
     "sh601618": {
@@ -417,29 +417,29 @@
         "cap": 5.3,
         "focus": 8.3,
         "profit": 3,
-        "consolidation": 4.1,
-        "bottom": 8.2,
+        "consolidation": 4.2,
+        "bottom": 7.9,
         "volume": 0.7
       },
-      "points": 37.3,
+      "points": 37.1,
       "max": 65,
-      "percent": 57.4,
+      "percent": 57.1,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 519,
+        "capYi": 521,
         "mainRatio": 0.677,
         "mainItem": "主体业务",
         "profitYoy": -91.2,
         "priorProfitYoy": -32.4,
-        "boxHeight": 0.578,
-        "months": 14,
-        "position": 0.223,
-        "pAll": 30.9,
-        "p52": 9.3,
-        "volRatio": 0.77
+        "boxHeight": 0.591,
+        "months": 15,
+        "position": 0.26,
+        "pAll": 32.7,
+        "p52": 16,
+        "volRatio": 0.76
       }
     },
     "sh603227": {
@@ -449,28 +449,28 @@
         "focus": 6.4,
         "profit": 4.5,
         "consolidation": 4,
-        "bottom": 7.2,
-        "volume": 0.2
+        "bottom": 6.5,
+        "volume": 0
       },
-      "points": 39.7,
+      "points": 39,
       "max": 65,
-      "percent": 61.1,
+      "percent": 60,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "广东省环保集团有限公司",
-        "capYi": 73,
+        "capYi": 76,
         "mainRatio": 0.488,
         "mainItem": "化工产品",
         "profitYoy": -25.2,
         "priorProfitYoy": -21.5,
         "boxHeight": 0.738,
-        "months": 8,
-        "position": 0.341,
-        "pAll": 52.2,
-        "p52": 6.9,
-        "volRatio": 0.65
+        "months": 9,
+        "position": 0.42,
+        "pAll": 54.7,
+        "p52": 22.9,
+        "volRatio": 0.58
       }
     },
     "sz301058": {
@@ -480,28 +480,28 @@
         "focus": 8.8,
         "profit": 5.5,
         "consolidation": 5.5,
-        "bottom": 9.4,
-        "volume": 0.4
+        "bottom": 9.5,
+        "volume": 0.3
       },
-      "points": 47.4,
+      "points": 47.3,
       "max": 65,
-      "percent": 72.9,
+      "percent": 72.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中粮集团有限公司",
-        "capYi": 41,
+        "capYi": 39,
         "mainRatio": 0.735,
         "mainItem": "机电工程系统交付",
         "profitYoy": 0.5,
         "priorProfitYoy": 5.7,
-        "boxHeight": 0.637,
-        "months": 21,
-        "position": 0.072,
-        "pAll": 6.3,
-        "p52": 8.4,
-        "volRatio": 0.7
+        "boxHeight": 0.676,
+        "months": 22,
+        "position": 0.067,
+        "pAll": 3.1,
+        "p52": 12.1,
+        "volRatio": 0.68
       }
     },
     "sh600459": {
@@ -511,28 +511,28 @@
         "focus": 5.1,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 5.4,
-        "volume": 6.4
+        "bottom": 5.2,
+        "volume": 5.5
       },
-      "points": 39.2,
+      "points": 38.5,
       "max": 65,
-      "percent": 60.3,
+      "percent": 59.2,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "云南省人民政府国有资产监督管理委员会",
-        "capYi": 133,
+        "capYi": 128,
         "mainRatio": 0.355,
         "mainItem": "贵金属再生资源产品",
         "profitYoy": 14,
         "priorProfitYoy": 79.7,
         "boxHeight": 1.416,
-        "months": 5,
-        "position": 0.541,
-        "pAll": 87.5,
-        "p52": 4,
-        "volRatio": 2.13
+        "months": 6,
+        "position": 0.561,
+        "pAll": 85.4,
+        "p52": 12.1,
+        "volRatio": 1.92
       }
     },
     "sz002237": {
@@ -542,8 +542,8 @@
         "focus": 7.5,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 7,
-        "volume": 2.5
+        "bottom": 7.1,
+        "volume": 2.4
       },
       "points": 41.3,
       "max": 65,
@@ -553,17 +553,17 @@
       "metrics": {
         "ownerType": "province",
         "owner": "江西省国有资产监督管理委员会",
-        "capYi": 155,
+        "capYi": 151,
         "mainRatio": 0.603,
         "mainItem": "黄金",
         "profitYoy": 28.3,
         "priorProfitYoy": -6.5,
         "boxHeight": 1.346,
-        "months": 10,
-        "position": 0.361,
-        "pAll": 59.2,
-        "p52": 1.6,
-        "volRatio": 1.2
+        "months": 11,
+        "position": 0.346,
+        "pAll": 53.1,
+        "p52": 6.9,
+        "volRatio": 1.17
       }
     },
     "sz000554": {
@@ -573,28 +573,28 @@
         "focus": 8.4,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 7.2,
-        "volume": 1.5
+        "bottom": 7.7,
+        "volume": 1.4
       },
-      "points": 44.9,
+      "points": 45.4,
       "max": 65,
-      "percent": 69.1,
+      "percent": 69.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国石油化工集团有限公司",
-        "capYi": 29,
+        "capYi": 27,
         "mainRatio": 0.693,
         "mainItem": "汽油",
         "profitYoy": 47.9,
         "priorProfitYoy": 169.3,
         "boxHeight": 0.86,
-        "months": 9,
-        "position": 0.341,
-        "pAll": 50,
-        "p52": 10.2,
-        "volRatio": 0.96
+        "months": 10,
+        "position": 0.281,
+        "pAll": 42.1,
+        "p52": 7,
+        "volRatio": 0.94
       }
     },
     "sh600328": {
@@ -604,28 +604,28 @@
         "focus": 5.7,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 8.1,
-        "volume": 1.6
+        "bottom": 7.6,
+        "volume": 0.8
       },
-      "points": 39.1,
+      "points": 38.2,
       "max": 65,
-      "percent": 60.2,
+      "percent": 58.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国盐业集团有限公司",
-        "capYi": 76,
+        "capYi": 79,
         "mainRatio": 0.417,
         "mainItem": "纯碱",
         "profitYoy": -98.9,
         "priorProfitYoy": -71.1,
-        "boxHeight": 0.877,
-        "months": 9,
-        "position": 0.231,
-        "pAll": 37.9,
-        "p52": 0.9,
-        "volRatio": 0.98
+        "boxHeight": 0.961,
+        "months": 10,
+        "position": 0.291,
+        "pAll": 40.8,
+        "p52": 11.4,
+        "volRatio": 0.8
       }
     },
     "sh600963": {
@@ -635,28 +635,28 @@
         "focus": 6.4,
         "profit": 2,
         "consolidation": 5,
-        "bottom": 7.5,
-        "volume": 2.8
+        "bottom": 7.8,
+        "volume": 4
       },
-      "points": 39.5,
+      "points": 40.5,
       "max": 65,
-      "percent": 60.8,
+      "percent": 62.3,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国诚通控股集团有限公司",
-        "capYi": 69,
+        "capYi": 66,
         "mainRatio": 0.494,
         "mainItem": "印刷用纸",
         "profitYoy": -36.4,
         "priorProfitYoy": -2173.6,
         "boxHeight": 1.01,
-        "months": 25,
-        "position": 0.304,
-        "pAll": 32.5,
-        "p52": 27.2,
-        "volRatio": 1.27
+        "months": 26,
+        "position": 0.266,
+        "pAll": 30,
+        "p52": 21.6,
+        "volRatio": 1.56
       }
     },
     "sh600348": {
@@ -666,28 +666,28 @@
         "focus": 10,
         "profit": 4.5,
         "consolidation": 4,
-        "bottom": 5.4,
-        "volume": 1
+        "bottom": 6.6,
+        "volume": 0.7
       },
-      "points": 38.6,
+      "points": 39.6,
       "max": 65,
-      "percent": 59.4,
+      "percent": 60.9,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "山西省人民政府国有资产监督管理委员会",
-        "capYi": 298,
+        "capYi": 284,
         "mainRatio": 0.884,
         "mainItem": "煤炭",
         "profitYoy": -23.7,
         "priorProfitYoy": -58.7,
         "boxHeight": 0.739,
-        "months": 7,
-        "position": 0.534,
-        "pAll": 66.7,
-        "p52": 33.5,
-        "volRatio": 0.83
+        "months": 8,
+        "position": 0.406,
+        "pAll": 54.5,
+        "p52": 19.8,
+        "volRatio": 0.78
       }
     },
     "sh603639": {
@@ -697,28 +697,28 @@
         "focus": 10,
         "profit": 4.5,
         "consolidation": 4,
-        "bottom": 9.7,
-        "volume": 0.3
+        "bottom": 9.5,
+        "volume": 0
       },
-      "points": 41.3,
+      "points": 41,
       "max": 65,
-      "percent": 63.5,
+      "percent": 63.1,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "other",
         "owner": "张爱英,葛尧伦,葛家成",
-        "capYi": 31,
+        "capYi": 30,
         "mainRatio": 0.972,
         "mainItem": "农药",
         "profitYoy": -2.9,
         "priorProfitYoy": -66.9,
-        "boxHeight": 0.663,
-        "months": 15,
-        "position": 0.034,
-        "pAll": 4.2,
-        "p52": 2.2,
-        "volRatio": 0.67
+        "boxHeight": 0.784,
+        "months": 16,
+        "position": 0.059,
+        "pAll": 1.7,
+        "p52": 12.4,
+        "volRatio": 0.61
       }
     },
     "sh600299": {
@@ -728,7 +728,7 @@
         "focus": 9.1,
         "profit": 4.5,
         "consolidation": 4,
-        "bottom": 8.5,
+        "bottom": 8.4,
         "volume": 9
       },
       "points": 46,
@@ -745,11 +745,11 @@
         "profitYoy": -9.2,
         "priorProfitYoy": 10258.6,
         "boxHeight": 0.861,
-        "months": 7,
-        "position": 0.188,
-        "pAll": 24.2,
-        "p52": 10.7,
-        "volRatio": 3.29
+        "months": 8,
+        "position": 0.193,
+        "pAll": 25,
+        "p52": 10.8,
+        "volRatio": 3.45
       }
     },
     "sz000923": {
@@ -759,28 +759,28 @@
         "focus": 8.4,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 7.8,
+        "bottom": 7.9,
         "volume": 2.5
       },
-      "points": 44.9,
+      "points": 45,
       "max": 65,
-      "percent": 69.1,
+      "percent": 69.2,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "河北省人民政府国有资产监督管理委员会",
-        "capYi": 89,
+        "capYi": 88,
         "mainRatio": 0.693,
         "mainItem": "磁铁矿",
         "profitYoy": 0.2,
         "priorProfitYoy": -39.1,
         "boxHeight": 1.017,
-        "months": 9,
-        "position": 0.265,
+        "months": 10,
+        "position": 0.259,
         "pAll": 36.4,
-        "p52": 11.8,
-        "volRatio": 1.21
+        "p52": 10.3,
+        "volRatio": 1.2
       }
     },
     "sh600583": {
@@ -791,7 +791,7 @@
         "profit": 5.5,
         "consolidation": 4,
         "bottom": 4.6,
-        "volume": 1.4
+        "volume": 1.5
       },
       "points": 39.4,
       "max": 65,
@@ -801,16 +801,16 @@
       "metrics": {
         "ownerType": "central",
         "owner": "中国海洋石油集团有限公司",
-        "capYi": 286,
+        "capYi": 284,
         "mainRatio": 0.77,
         "mainItem": "海洋工程总承包项目收入",
         "profitYoy": 2,
         "priorProfitYoy": 46.2,
         "boxHeight": 0.495,
-        "months": 9,
-        "position": 0.625,
+        "months": 10,
+        "position": 0.622,
         "pAll": 73.8,
-        "p52": 45.6,
+        "p52": 44.9,
         "volRatio": 0.95
       }
     },
@@ -821,28 +821,28 @@
         "focus": 9.9,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 6.1,
-        "volume": 2.8
+        "bottom": 6.2,
+        "volume": 2.3
       },
-      "points": 40.5,
+      "points": 40.3,
       "max": 65,
-      "percent": 62.3,
+      "percent": 62,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 1366,
+        "capYi": 1343,
         "mainRatio": 0.838,
         "mainItem": "营销板块",
         "profitYoy": 4.1,
         "priorProfitYoy": 81.9,
-        "boxHeight": 1.857,
-        "months": 10,
-        "position": 0.463,
-        "pAll": 72.4,
-        "p52": 7.1,
-        "volRatio": 1.27
+        "boxHeight": 1.828,
+        "months": 11,
+        "position": 0.455,
+        "pAll": 72.1,
+        "p52": 5.5,
+        "volRatio": 1.16
       }
     },
     "sh600509": {
@@ -852,90 +852,90 @@
         "focus": 8.7,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 7.6,
-        "volume": 2.4
+        "bottom": 8.2,
+        "volume": 0.7
       },
-      "points": 45.6,
+      "points": 45.1,
       "max": 65,
-      "percent": 70.2,
+      "percent": 69.4,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "新疆生产建设兵团第八师国有资产监督管理委员会",
-        "capYi": 89,
+        "capYi": 82,
         "mainRatio": 0.718,
         "mainItem": "供电",
         "profitYoy": 42.6,
         "priorProfitYoy": -67.8,
         "boxHeight": 0.974,
-        "months": 6,
-        "position": 0.289,
-        "pAll": 44.6,
-        "p52": 5.4,
-        "volRatio": 1.16
+        "months": 7,
+        "position": 0.222,
+        "pAll": 32.1,
+        "p52": 7.5,
+        "volRatio": 0.77
       }
     },
     "sh600378": {
       "items": {
         "owner": 10,
-        "cap": 5.6,
+        "cap": 5.4,
         "focus": 7.9,
         "profit": 8.5,
         "consolidation": 4,
-        "bottom": 6.1,
+        "bottom": 5.7,
         "volume": 9
       },
-      "points": 47.9,
+      "points": 47.4,
       "max": 65,
-      "percent": 73.7,
+      "percent": 72.9,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 411,
+        "capYi": 454,
         "mainRatio": 0.638,
         "mainItem": "高端氟材料",
         "profitYoy": 121.6,
         "priorProfitYoy": -20.4,
         "boxHeight": 2.238,
-        "months": 5,
-        "position": 0.459,
-        "pAll": 72.7,
-        "p52": 5.6,
-        "volRatio": 9.55
+        "months": 6,
+        "position": 0.509,
+        "pAll": 75.8,
+        "p52": 13.6,
+        "volRatio": 8.21
       }
     },
     "sz000629": {
       "items": {
         "owner": 10,
-        "cap": 6.2,
+        "cap": 6.3,
         "focus": 5.9,
         "profit": 2,
         "consolidation": 4,
         "bottom": 8.5,
-        "volume": 2.3
+        "volume": 1.7
       },
-      "points": 35.7,
+      "points": 35.4,
       "max": 65,
-      "percent": 54.9,
+      "percent": 54.5,
       "complete": true,
       "band": "high",
       "metrics": {
         "ownerType": "central",
         "owner": "鞍钢集团有限公司",
-        "capYi": 242,
+        "capYi": 236,
         "mainRatio": 0.437,
         "mainItem": "钛产品",
         "profitYoy": -140.1,
         "priorProfitYoy": -75.9,
         "boxHeight": 0.824,
-        "months": 9,
-        "position": 0.182,
-        "pAll": 28.3,
-        "p52": 3.1,
-        "volRatio": 1.16
+        "months": 10,
+        "position": 0.187,
+        "pAll": 26.7,
+        "p52": 6.7,
+        "volRatio": 1.01
       }
     },
     "sh601061": {
@@ -945,8 +945,8 @@
         "focus": 9.9,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 6.5,
-        "volume": 0.7
+        "bottom": 6.4,
+        "volume": 1
       },
       "points": 41.6,
       "max": 65,
@@ -956,17 +956,17 @@
       "metrics": {
         "ownerType": "central",
         "owner": "中国中信集团有限公司",
-        "capYi": 437,
+        "capYi": 430,
         "mainRatio": 0.84,
         "mainItem": "有色金属产品",
         "profitYoy": 41,
         "priorProfitYoy": -7.4,
         "boxHeight": 1.497,
-        "months": 9,
-        "position": 0.411,
-        "pAll": 68.2,
-        "p52": 0.6,
-        "volRatio": 0.78
+        "months": 10,
+        "position": 0.43,
+        "pAll": 66.7,
+        "p52": 7.5,
+        "volRatio": 0.83
       }
     },
     "sz002140": {
@@ -976,28 +976,28 @@
         "focus": 9.9,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 7.7,
-        "volume": 0.5
+        "bottom": 7.6,
+        "volume": 0.2
       },
-      "points": 45.4,
+      "points": 45.2,
       "max": 65,
-      "percent": 69.8,
+      "percent": 69.5,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国化学工程集团有限公司",
-        "capYi": 64,
+        "capYi": 63,
         "mainRatio": 0.838,
         "mainItem": "总承包收入",
         "profitYoy": 6.8,
         "priorProfitYoy": 29,
         "boxHeight": 0.957,
-        "months": 9,
-        "position": 0.282,
-        "pAll": 41.6,
-        "p52": 8.1,
-        "volRatio": 0.73
+        "months": 10,
+        "position": 0.286,
+        "pAll": 39.7,
+        "p52": 11.9,
+        "volRatio": 0.66
       }
     },
     "sh600230": {
@@ -1007,12 +1007,12 @@
         "focus": 5.9,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 7,
-        "volume": 3.8
+        "bottom": 6.8,
+        "volume": 3.3
       },
-      "points": 43.9,
+      "points": 43.4,
       "max": 65,
-      "percent": 67.5,
+      "percent": 66.8,
       "complete": true,
       "band": "mid",
       "metrics": {
@@ -1024,11 +1024,11 @@
         "profitYoy": 29.6,
         "priorProfitYoy": -86.3,
         "boxHeight": 1.578,
-        "months": 9,
-        "position": 0.359,
+        "months": 10,
+        "position": 0.385,
         "pAll": 58.8,
-        "p52": 1.6,
-        "volRatio": 1.52
+        "p52": 8.2,
+        "volRatio": 1.39
       }
     },
     "sh600282": {
@@ -1038,59 +1038,59 @@
         "focus": 7.5,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 7.8,
+        "bottom": 6.7,
         "volume": 1.8
       },
-      "points": 41.1,
+      "points": 40.1,
       "max": 65,
-      "percent": 63.2,
+      "percent": 61.7,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国中信集团有限公司",
-        "capYi": 262,
+        "capYi": 274,
         "mainRatio": 0.605,
         "mainItem": "钢材销售",
         "profitYoy": 13,
         "priorProfitYoy": 15.4,
         "boxHeight": 0.539,
-        "months": 9,
-        "position": 0.271,
-        "pAll": 39.4,
-        "p52": 8.8,
+        "months": 10,
+        "position": 0.389,
+        "pAll": 51.5,
+        "p52": 19.9,
         "volRatio": 1.03
       }
     },
     "sz002258": {
       "items": {
         "owner": 10,
-        "cap": 6.5,
+        "cap": 10,
         "focus": 7.7,
         "profit": 8.5,
         "consolidation": 4,
-        "bottom": 4,
-        "volume": 5.1
+        "bottom": 5.4,
+        "volume": 4.9
       },
-      "points": 44.3,
+      "points": 48.3,
       "max": 65,
-      "percent": 68.2,
+      "percent": 74.3,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国工程物理研究院",
-        "capYi": 116,
+        "capYi": 99,
         "mainRatio": 0.619,
         "mainItem": "农药原药",
         "profitYoy": 138.8,
         "priorProfitYoy": -66.4,
         "boxHeight": 1.691,
-        "months": 10,
-        "position": 0.698,
-        "pAll": 85.5,
-        "p52": 46.3,
-        "volRatio": 1.82
+        "months": 11,
+        "position": 0.532,
+        "pAll": 75.7,
+        "p52": 19.6,
+        "volRatio": 1.79
       }
     },
     "sz000830": {
@@ -1100,8 +1100,8 @@
         "focus": 9.9,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 9.1,
-        "volume": 2.5
+        "bottom": 9.4,
+        "volume": 2
       },
       "points": 41.6,
       "max": 65,
@@ -1111,17 +1111,17 @@
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 193,
+        "capYi": 190,
         "mainRatio": 0.841,
         "mainItem": "化工产品",
         "profitYoy": -63.8,
         "priorProfitYoy": 126.9,
-        "boxHeight": 1.208,
-        "months": 10,
-        "position": 0.11,
-        "pAll": 18.2,
-        "p52": 0.4,
-        "volRatio": 1.19
+        "boxHeight": 0.964,
+        "months": 11,
+        "position": 0.078,
+        "pAll": 9.1,
+        "p52": 5.8,
+        "volRatio": 1.09
       }
     },
     "sz002430": {
@@ -1132,27 +1132,27 @@
         "profit": 5.5,
         "consolidation": 4,
         "bottom": 4.9,
-        "volume": 7.6
+        "volume": 6.8
       },
-      "points": 40.1,
+      "points": 39.6,
       "max": 65,
-      "percent": 61.7,
+      "percent": 60.9,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "city",
         "owner": "杭州市人民政府国有资产监督管理委员会",
-        "capYi": 249,
+        "capYi": 250,
         "mainRatio": 0.67,
         "mainItem": "气体销售",
         "profitYoy": 5.7,
         "priorProfitYoy": -23.4,
         "boxHeight": 0.86,
-        "months": 9,
-        "position": 0.587,
-        "pAll": 78.3,
-        "p52": 29.2,
-        "volRatio": 2.41
+        "months": 10,
+        "position": 0.589,
+        "pAll": 78.4,
+        "p52": 29.7,
+        "volRatio": 2.23
       }
     },
     "sh600486": {
@@ -1162,28 +1162,28 @@
         "focus": 7.7,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 7.5,
-        "volume": 4.3
+        "bottom": 7.9,
+        "volume": 3.5
       },
-      "points": 42.7,
+      "points": 42.5,
       "max": 65,
-      "percent": 65.7,
+      "percent": 65.4,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 220,
+        "capYi": 217,
         "mainRatio": 0.618,
         "mainItem": "原药",
         "profitYoy": 9.4,
         "priorProfitYoy": -22.8,
-        "boxHeight": 0.64,
-        "months": 9,
-        "position": 0.298,
-        "pAll": 39.4,
-        "p52": 15.4,
-        "volRatio": 1.63
+        "boxHeight": 0.633,
+        "months": 10,
+        "position": 0.254,
+        "pAll": 33.3,
+        "p52": 13.6,
+        "volRatio": 1.44
       }
     },
     "sh601958": {
@@ -1193,28 +1193,28 @@
         "focus": 10,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 4.7,
-        "volume": 7.6
+        "bottom": 4.8,
+        "volume": 6.4
       },
-      "points": 42.8,
+      "points": 42.1,
       "max": 65,
-      "percent": 65.8,
+      "percent": 64.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "陕西有色金属控股集团有限责任公司",
-        "capYi": 524,
+        "capYi": 523,
         "mainRatio": 0.892,
         "mainItem": "钼矿产品开采、冶炼及深加工",
         "profitYoy": 6.4,
         "priorProfitYoy": -0.4,
         "boxHeight": 2.503,
-        "months": 5,
-        "position": 0.61,
+        "months": 6,
+        "position": 0.603,
         "pAll": 90.2,
-        "p52": 17.3,
-        "volRatio": 2.44
+        "p52": 15.3,
+        "volRatio": 2.13
       }
     },
     "sz000960": {
@@ -1224,28 +1224,28 @@
         "focus": 6.5,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 5.8,
-        "volume": 5.5
+        "bottom": 5.4,
+        "volume": 4.6
       },
-      "points": 40.4,
+      "points": 39.5,
       "max": 65,
-      "percent": 62.2,
+      "percent": 60.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "云南省人民政府国有资产监督管理委员会",
-        "capYi": 368,
+        "capYi": 367,
         "mainRatio": 0.5,
         "mainItem": "锡锭",
         "profitYoy": 24.5,
         "priorProfitYoy": 40.5,
         "boxHeight": 2.78,
-        "months": 9,
-        "position": 0.496,
+        "months": 10,
+        "position": 0.537,
         "pAll": 81.3,
-        "p52": 2.1,
-        "volRatio": 1.92
+        "p52": 12.3,
+        "volRatio": 1.7
       }
     },
     "sz000962": {
@@ -1255,28 +1255,28 @@
         "focus": 10,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 4.3,
-        "volume": 3.6
+        "bottom": 4.4,
+        "volume": 3.2
       },
-      "points": 42.3,
+      "points": 42.1,
       "max": 65,
-      "percent": 65.1,
+      "percent": 64.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国有色矿业集团有限公司",
-        "capYi": 197,
+        "capYi": 199,
         "mainRatio": 0.997,
         "mainItem": "钽铌及其合金制品",
         "profitYoy": 20.5,
         "priorProfitYoy": 21.9,
-        "boxHeight": 8.693,
-        "months": 5,
-        "position": 0.649,
+        "boxHeight": 8.761,
+        "months": 6,
+        "position": 0.642,
         "pAll": 96.3,
-        "p52": 17.8,
-        "volRatio": 1.46
+        "p52": 16.1,
+        "volRatio": 1.38
       }
     },
     "sh600426": {
@@ -1286,12 +1286,12 @@
         "focus": 6.9,
         "profit": 4.5,
         "consolidation": 4,
-        "bottom": 7.8,
-        "volume": 5.8
+        "bottom": 7.7,
+        "volume": 5.6
       },
-      "points": 40.4,
+      "points": 40.2,
       "max": 65,
-      "percent": 62.2,
+      "percent": 61.8,
       "complete": true,
       "band": "mid",
       "metrics": {
@@ -1303,11 +1303,11 @@
         "profitYoy": -15,
         "priorProfitYoy": 4.5,
         "boxHeight": 0.974,
-        "months": 9,
-        "position": 0.271,
+        "months": 10,
+        "position": 0.279,
         "pAll": 42.4,
-        "p52": 4.1,
-        "volRatio": 1.99
+        "p52": 6.2,
+        "volRatio": 1.95
       }
     },
     "sh600379": {
@@ -1317,28 +1317,28 @@
         "focus": 9.2,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 5.3,
-        "volume": 9
+        "bottom": 5,
+        "volume": 7.5
       },
-      "points": 44.3,
+      "points": 43.1,
       "max": 65,
-      "percent": 68.2,
+      "percent": 66.3,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 37,
+        "capYi": 38,
         "mainRatio": 0.772,
         "mainItem": "电气装备行业",
         "profitYoy": -43.7,
         "priorProfitYoy": 28.1,
         "boxHeight": 1.163,
-        "months": 7,
-        "position": 0.544,
-        "pAll": 79.6,
-        "p52": 16.6,
-        "volRatio": 4.02
+        "months": 8,
+        "position": 0.579,
+        "pAll": 82.5,
+        "p52": 20.9,
+        "volRatio": 2.4
       }
     },
     "sh600456": {
@@ -1348,28 +1348,28 @@
         "focus": 10,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 6.8,
-        "volume": 0.6
+        "bottom": 6.9,
+        "volume": 0.4
       },
-      "points": 38,
+      "points": 37.9,
       "max": 65,
-      "percent": 58.5,
+      "percent": 58.3,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "陕西有色金属控股集团有限责任公司",
-        "capYi": 117,
+        "capYi": 111,
         "mainRatio": 0.877,
         "mainItem": "钛产品",
         "profitYoy": -36.6,
         "priorProfitYoy": 5.2,
-        "boxHeight": 0.903,
-        "months": 9,
-        "position": 0.384,
-        "pAll": 59.6,
-        "p52": 6.5,
-        "volRatio": 0.75
+        "boxHeight": 0.91,
+        "months": 10,
+        "position": 0.373,
+        "pAll": 56.3,
+        "p52": 8.8,
+        "volRatio": 0.69
       }
     },
     "sh600961": {
@@ -1379,28 +1379,28 @@
         "focus": 5.8,
         "profit": 7.5,
         "consolidation": 4,
-        "bottom": 4.9,
-        "volume": 6.3
+        "bottom": 5,
+        "volume": 4.9
       },
-      "points": 42.8,
+      "points": 41.9,
       "max": 65,
-      "percent": 65.8,
+      "percent": 64.5,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国五矿集团有限公司",
-        "capYi": 181,
+        "capYi": 177,
         "mainRatio": 0.433,
         "mainItem": "锌及锌合金",
         "profitYoy": 99.7,
         "priorProfitYoy": 29.7,
         "boxHeight": 3.455,
-        "months": 5,
-        "position": 0.586,
-        "pAll": 90,
-        "p52": 11.4,
-        "volRatio": 2.12
+        "months": 6,
+        "position": 0.584,
+        "pAll": 89.2,
+        "p52": 12.2,
+        "volRatio": 1.77
       }
     },
     "sz300527": {
@@ -1410,59 +1410,59 @@
         "focus": 10,
         "profit": 8.5,
         "consolidation": 4,
-        "bottom": 9.5,
+        "bottom": 9.2,
         "volume": 0
       },
-      "points": 51.1,
+      "points": 50.8,
       "max": 65,
-      "percent": 78.6,
+      "percent": 78.2,
       "complete": true,
       "band": "good",
       "metrics": {
         "ownerType": "central",
         "owner": "中国船舶集团有限公司",
-        "capYi": 66,
+        "capYi": 64,
         "mainRatio": 0.879,
         "mainItem": "应急交通工程装备",
         "profitYoy": 236,
         "priorProfitYoy": 95.2,
-        "boxHeight": 0.935,
-        "months": 16,
-        "position": 0.059,
-        "pAll": 5.6,
-        "p52": 6.4,
-        "volRatio": 0.36
+        "boxHeight": 0.998,
+        "months": 17,
+        "position": 0.093,
+        "pAll": 2.4,
+        "p52": 19.6,
+        "volRatio": 0.41
       }
     },
     "sh600301": {
       "items": {
         "owner": 9.5,
-        "cap": 6.1,
+        "cap": 6,
         "focus": 6.7,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 4,
-        "volume": 2.8
+        "bottom": 4.1,
+        "volume": 2.1
       },
-      "points": 37.6,
+      "points": 37.3,
       "max": 65,
-      "percent": 57.8,
+      "percent": 57.4,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "广西壮族自治区人民政府国有资产监督管理委员会",
-        "capYi": 277,
+        "capYi": 284,
         "mainRatio": 0.516,
         "mainItem": "锡锭",
         "profitYoy": 21.3,
         "priorProfitYoy": 97.6,
         "boxHeight": 4.911,
-        "months": 9,
-        "position": 0.708,
-        "pAll": 96.7,
-        "p52": 32.1,
-        "volRatio": 1.26
+        "months": 10,
+        "position": 0.672,
+        "pAll": 96.3,
+        "p52": 23.6,
+        "volRatio": 1.11
       }
     },
     "sh688750": {
@@ -1472,28 +1472,28 @@
         "focus": 10,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 9.3,
-        "volume": 0.1
+        "bottom": 9,
+        "volume": 0.2
       },
-      "points": 42.7,
+      "points": 42.5,
       "max": 65,
-      "percent": 65.7,
+      "percent": 65.4,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "湖南省人民政府国有资产监督管理委员会",
-        "capYi": 62,
+        "capYi": 59,
         "mainRatio": 0.957,
         "mainItem": "钛及钛合金产品",
         "profitYoy": -64.3,
         "priorProfitYoy": 2.1,
-        "boxHeight": 0.855,
-        "months": 15,
-        "position": 0.087,
-        "pAll": 8,
-        "p52": 9.6,
-        "volRatio": 0.63
+        "boxHeight": 0.869,
+        "months": 16,
+        "position": 0.122,
+        "pAll": 11.5,
+        "p52": 13.1,
+        "volRatio": 0.64
       }
     },
     "sh600549": {
@@ -1503,28 +1503,28 @@
         "focus": 6.1,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 4.8,
-        "volume": 6.3
+        "bottom": 4.7,
+        "volume": 5.7
       },
-      "points": 39.3,
+      "points": 38.8,
       "max": 65,
-      "percent": 60.5,
+      "percent": 59.7,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "福建省人民政府国有资产监督管理委员会",
-        "capYi": 557,
+        "capYi": 559,
         "mainRatio": 0.461,
         "mainItem": "钨钼等有色金属制品",
         "profitYoy": 44.2,
         "priorProfitYoy": 8.5,
         "boxHeight": 5.315,
-        "months": 5,
-        "position": 0.601,
+        "months": 6,
+        "position": 0.607,
         "pAll": 95.8,
-        "p52": 6.6,
-        "volRatio": 2.12
+        "p52": 7.9,
+        "volRatio": 1.98
       }
     },
     "sh600392": {
@@ -1534,10 +1534,10 @@
         "focus": null,
         "profit": 8.5,
         "consolidation": 4,
-        "bottom": 5.3,
-        "volume": 3.6
+        "bottom": 5.1,
+        "volume": 3.2
       },
-      "points": 37.3,
+      "points": 36.9,
       "max": 56,
       "percent": null,
       "complete": false,
@@ -1545,17 +1545,17 @@
       "metrics": {
         "ownerType": "central",
         "owner": "中华人民共和国财政部",
-        "capYi": 278,
+        "capYi": 273,
         "mainRatio": null,
         "mainItem": null,
         "profitYoy": 310.3,
         "priorProfitYoy": -26.5,
         "boxHeight": 3.501,
-        "months": 9,
-        "position": 0.548,
-        "pAll": 86.7,
-        "p52": 6.9,
-        "volRatio": 1.46
+        "months": 10,
+        "position": 0.568,
+        "pAll": 85.4,
+        "p52": 13.9,
+        "volRatio": 1.37
       }
     },
     "sh600111": {
@@ -1565,10 +1565,10 @@
         "focus": null,
         "profit": 8.5,
         "consolidation": 4,
-        "bottom": 6.9,
-        "volume": 1
+        "bottom": 6.8,
+        "volume": 0.2
       },
-      "points": 35,
+      "points": 34.6,
       "max": 56,
       "percent": null,
       "complete": false,
@@ -1576,17 +1576,17 @@
       "metrics": {
         "ownerType": "province",
         "owner": "内蒙古自治区人民政府",
-        "capYi": 1311,
+        "capYi": 1258,
         "mainRatio": 1.734,
         "mainItem": "生产业务分部",
         "profitYoy": 128.1,
         "priorProfitYoy": -61.1,
         "boxHeight": 2.739,
-        "months": 9,
-        "position": 0.377,
-        "pAll": 57.6,
-        "p52": 7.8,
-        "volRatio": 0.84
+        "months": 10,
+        "position": 0.38,
+        "pAll": 54.5,
+        "p52": 13.2,
+        "volRatio": 0.66
       }
     },
     "sh600737": {
@@ -1596,8 +1596,8 @@
         "focus": 10,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 4.8,
-        "volume": 6
+        "bottom": 4.6,
+        "volume": 6.1
       },
       "points": 39.6,
       "max": 65,
@@ -1607,17 +1607,17 @@
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 255,
+        "capYi": 259,
         "mainRatio": 0.9,
         "mainItem": "食糖类商品",
         "profitYoy": -52,
         "priorProfitYoy": -19.4,
-        "boxHeight": 1.613,
-        "months": 10,
-        "position": 0.605,
-        "pAll": 85.4,
-        "p52": 23.2,
-        "volRatio": 2.04
+        "boxHeight": 1.529,
+        "months": 11,
+        "position": 0.618,
+        "pAll": 86.3,
+        "p52": 25.1,
+        "volRatio": 2.08
       }
     },
     "sz002057": {
@@ -1627,28 +1627,28 @@
         "focus": 5.2,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 8.2,
-        "volume": 2.5
+        "bottom": 8.5,
+        "volume": 2.3
       },
-      "points": 42.8,
+      "points": 42.9,
       "max": 65,
-      "percent": 65.8,
+      "percent": 66,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 55,
+        "capYi": 54,
         "mainRatio": 0.366,
         "mainItem": "工业原料",
         "profitYoy": 4.5,
         "priorProfitYoy": -29.7,
         "boxHeight": 1.115,
-        "months": 5,
-        "position": 0.223,
-        "pAll": 36.4,
-        "p52": 1.1,
-        "volRatio": 1.2
+        "months": 6,
+        "position": 0.19,
+        "pAll": 24.2,
+        "p52": 11,
+        "volRatio": 1.16
       }
     },
     "sh601568": {
@@ -1657,60 +1657,60 @@
         "cap": 6.5,
         "focus": 10,
         "profit": 3,
-        "consolidation": 8.6,
-        "bottom": 9.9,
-        "volume": 2.2
+        "consolidation": 8.5,
+        "bottom": 9.8,
+        "volume": 2
       },
-      "points": 45.9,
+      "points": 45.5,
       "max": 65,
-      "percent": 70.6,
+      "percent": 70,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "陕西省人民政府国有资产监督管理委员会",
-        "capYi": 133,
+        "capYi": 131,
         "mainRatio": 0.919,
         "mainItem": "基本化学原料制造业",
         "profitYoy": -36.9,
         "priorProfitYoy": -48.2,
-        "boxHeight": 0.364,
-        "months": 33,
-        "position": 0.011,
-        "pAll": 1.4,
-        "p52": 0.7,
-        "volRatio": 1.12
+        "boxHeight": 0.385,
+        "months": 34,
+        "position": 0.028,
+        "pAll": 1.3,
+        "p52": 4.9,
+        "volRatio": 1.07
       }
     },
     "sz000738": {
       "items": {
         "owner": 10,
-        "cap": 6.3,
+        "cap": 6.5,
         "focus": 10,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 6.9,
-        "volume": 2.3
+        "bottom": 7.1,
+        "volume": 1.7
       },
-      "points": 39.5,
+      "points": 39.4,
       "max": 65,
-      "percent": 60.8,
+      "percent": 60.6,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国航空发动机集团有限公司",
-        "capYi": 229,
+        "capYi": 206,
         "mainRatio": 0.888,
         "mainItem": "航空发动机及燃气轮机控制系统",
         "profitYoy": -54.3,
         "priorProfitYoy": 5.4,
         "boxHeight": 0.882,
-        "months": 9,
-        "position": 0.369,
-        "pAll": 56.3,
-        "p52": 7.8,
-        "volRatio": 1.15
+        "months": 10,
+        "position": 0.343,
+        "pAll": 51.2,
+        "p52": 8.8,
+        "volRatio": 1
       }
     },
     "sz002092": {
@@ -1721,27 +1721,27 @@
         "profit": 2,
         "consolidation": 4,
         "bottom": 9.6,
-        "volume": 4.2
+        "volume": 3.4
       },
-      "points": 39.7,
+      "points": 39.2,
       "max": 65,
-      "percent": 61.1,
+      "percent": 60.3,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "新疆维吾尔自治区人民政府国有资产监督管理委员会",
-        "capYi": 99,
+        "capYi": 95,
         "mainRatio": 0.361,
         "mainItem": "聚氯乙烯",
         "profitYoy": 61.3,
         "priorProfitYoy": 63.7,
         "boxHeight": 1.139,
-        "months": 9,
-        "position": 0.048,
-        "pAll": 6,
-        "p52": 3,
-        "volRatio": 1.6
+        "months": 10,
+        "position": 0.046,
+        "pAll": 5.5,
+        "p52": 3.3,
+        "volRatio": 1.41
       }
     },
     "sz000657": {
@@ -1752,27 +1752,27 @@
         "profit": 8.5,
         "consolidation": 4,
         "bottom": 4.3,
-        "volume": 5.3
+        "volume": 4.5
       },
-      "points": 45.2,
+      "points": 44.8,
       "max": 65,
-      "percent": 69.5,
+      "percent": 68.9,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国五矿集团有限公司",
-        "capYi": 876,
+        "capYi": 884,
         "mainRatio": 1,
         "mainItem": "硬质合金及钨产品",
         "profitYoy": 585.4,
         "priorProfitYoy": -51.4,
         "boxHeight": 12.244,
-        "months": 5,
-        "position": 0.654,
-        "pAll": 96.3,
-        "p52": 19.1,
-        "volRatio": 1.88
+        "months": 6,
+        "position": 0.65,
+        "pAll": 95.8,
+        "p52": 18.7,
+        "volRatio": 1.69
       }
     },
     "sz002556": {
@@ -1782,28 +1782,28 @@
         "focus": 9.7,
         "profit": 10,
         "consolidation": 4,
-        "bottom": 8.7,
-        "volume": 0.4
+        "bottom": 8.6,
+        "volume": 0.3
       },
-      "points": 51.9,
+      "points": 51.7,
       "max": 65,
-      "percent": 79.8,
+      "percent": 79.5,
       "complete": true,
       "band": "good",
       "metrics": {
         "ownerType": "province",
         "owner": "安徽省供销合作社联合社",
-        "capYi": 40,
+        "capYi": 39,
         "mainRatio": 0.818,
         "mainItem": "农资产品",
         "profitYoy": 239.5,
         "priorProfitYoy": 184.2,
         "boxHeight": 0.729,
-        "months": 9,
-        "position": 0.156,
-        "pAll": 23.8,
-        "p52": 3.3,
-        "volRatio": 0.7
+        "months": 10,
+        "position": 0.172,
+        "pAll": 22.6,
+        "p52": 9,
+        "volRatio": 0.67
       }
     },
     "sh600298": {
@@ -1813,27 +1813,27 @@
         "focus": 10,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 5.9,
-        "volume": 2.8
+        "bottom": 6.2,
+        "volume": 2.7
       },
-      "points": 39.5,
+      "points": 39.7,
       "max": 65,
-      "percent": 60.8,
+      "percent": 61.1,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "city",
         "owner": "宜昌市人民政府国有资产监督管理委员会",
-        "capYi": 318,
+        "capYi": 317,
         "mainRatio": 0.883,
         "mainItem": "酵母及相关行业",
         "profitYoy": 16.2,
         "priorProfitYoy": 5.8,
         "boxHeight": 0.619,
-        "months": 9,
-        "position": 0.48,
-        "pAll": 60.6,
-        "p52": 29.1,
+        "months": 10,
+        "position": 0.455,
+        "pAll": 57.6,
+        "p52": 27.4,
         "volRatio": 1.26
       }
     },
@@ -1844,28 +1844,28 @@
         "focus": 8.5,
         "profit": 4.5,
         "consolidation": 5,
-        "bottom": 8.2,
-        "volume": 1.9
+        "bottom": 7.8,
+        "volume": 2
       },
-      "points": 44.9,
+      "points": 44.6,
       "max": 65,
-      "percent": 69.1,
+      "percent": 68.6,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国供销集团有限公司",
-        "capYi": 27,
+        "capYi": 26,
         "mainRatio": 0.696,
         "mainItem": "农药制剂",
         "profitYoy": -23.3,
         "priorProfitYoy": -3.1,
-        "boxHeight": 0.898,
-        "months": 30,
-        "position": 0.223,
-        "pAll": 32.1,
-        "p52": 7.5,
-        "volRatio": 1.07
+        "boxHeight": 0.97,
+        "months": 31,
+        "position": 0.273,
+        "pAll": 31.8,
+        "p52": 20.5,
+        "volRatio": 1.09
       }
     },
     "sh600618": {
@@ -1875,28 +1875,28 @@
         "focus": 4.9,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 7,
-        "volume": 0.8
+        "bottom": 6.9,
+        "volume": 0.3
       },
-      "points": 38,
+      "points": 37.6,
       "max": 65,
-      "percent": 58.5,
+      "percent": 57.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "city",
         "owner": "上海市国有资产监督管理委员会",
-        "capYi": 99,
+        "capYi": 97,
         "mainRatio": 0.338,
         "mainItem": "氯产品",
         "profitYoy": 8.5,
         "priorProfitYoy": 16.4,
         "boxHeight": 1.369,
-        "months": 10,
-        "position": 0.358,
-        "pAll": 59.6,
-        "p52": 0,
-        "volRatio": 0.79
+        "months": 11,
+        "position": 0.372,
+        "pAll": 57.9,
+        "p52": 6.1,
+        "volRatio": 0.67
       }
     },
     "sz300470": {
@@ -1906,12 +1906,12 @@
         "focus": 10,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 7.5,
-        "volume": 0.8
+        "bottom": 7.4,
+        "volume": 0.7
       },
-      "points": 45.1,
+      "points": 44.9,
       "max": 65,
-      "percent": 69.4,
+      "percent": 69.1,
       "complete": true,
       "band": "mid",
       "metrics": {
@@ -1923,11 +1923,11 @@
         "profitYoy": 0.1,
         "priorProfitYoy": 16.5,
         "boxHeight": 0.455,
-        "months": 9,
-        "position": 0.301,
-        "pAll": 44.9,
-        "p52": 7.8,
-        "volRatio": 0.8
+        "months": 10,
+        "position": 0.318,
+        "pAll": 45.3,
+        "p52": 11.5,
+        "volRatio": 0.77
       }
     },
     "sh600819": {
@@ -1937,28 +1937,28 @@
         "focus": 6.6,
         "profit": 6,
         "consolidation": 4,
-        "bottom": 8.3,
-        "volume": 0.5
+        "bottom": 8.9,
+        "volume": 0.1
       },
-      "points": 43.3,
+      "points": 43.6,
       "max": 65,
-      "percent": 66.6,
+      "percent": 67.1,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "province",
         "owner": "上海地产(集团)有限公司",
-        "capYi": 49,
+        "capYi": 44,
         "mainRatio": 0.515,
         "mainItem": "汽车加工玻璃",
         "profitYoy": 22.8,
         "priorProfitYoy": 168,
         "boxHeight": 1.06,
-        "months": 9,
-        "position": 0.203,
-        "pAll": 30,
-        "p52": 5.7,
-        "volRatio": 0.71
+        "months": 10,
+        "position": 0.13,
+        "pAll": 15.4,
+        "p52": 9.3,
+        "volRatio": 0.63
       }
     },
     "sh688295": {
@@ -1968,28 +1968,28 @@
         "focus": 10,
         "profit": 8.5,
         "consolidation": 4,
-        "bottom": 7.1,
-        "volume": 6.4
+        "bottom": 6.7,
+        "volume": 4.6
       },
-      "points": 49.6,
+      "points": 48.1,
       "max": 65,
-      "percent": 76.3,
+      "percent": 74,
       "complete": true,
-      "band": "good",
+      "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国建材集团有限公司",
-        "capYi": 272,
+        "capYi": 279,
         "mainRatio": 0.99,
         "mainItem": "碳纤维",
         "profitYoy": 137.1,
         "priorProfitYoy": -177.8,
         "boxHeight": 2.49,
-        "months": 5,
-        "position": 0.348,
-        "pAll": 48.2,
-        "p52": 14.7,
-        "volRatio": 2.13
+        "months": 6,
+        "position": 0.393,
+        "pAll": 54.4,
+        "p52": 16.6,
+        "volRatio": 1.7
       }
     },
     "sh600409": {
@@ -1999,28 +1999,28 @@
         "focus": 6.7,
         "profit": 3,
         "consolidation": 4,
-        "bottom": 8.9,
-        "volume": 2.3
+        "bottom": 8.7,
+        "volume": 1.8
       },
-      "points": 35.9,
+      "points": 35.4,
       "max": 65,
-      "percent": 55.2,
+      "percent": 54.5,
       "complete": true,
       "band": "high",
       "metrics": {
         "ownerType": "city",
         "owner": "唐山市人民政府国有资产监督管理委员会",
-        "capYi": 108,
+        "capYi": 105,
         "mainRatio": 0.516,
         "mainItem": "粘胶短纤维",
         "profitYoy": -98.9,
         "priorProfitYoy": -22.3,
-        "boxHeight": 0.833,
-        "months": 9,
-        "position": 0.13,
+        "boxHeight": 0.816,
+        "months": 10,
+        "position": 0.161,
         "pAll": 21.2,
-        "p52": 0.7,
-        "volRatio": 1.14
+        "p52": 8.4,
+        "volRatio": 1.03
       }
     },
     "sh600195": {
@@ -2029,29 +2029,29 @@
         "cap": 10,
         "focus": 5.3,
         "profit": 3,
-        "consolidation": 5,
-        "bottom": 8.2,
+        "consolidation": 6.3,
+        "bottom": 8.7,
         "volume": 0
       },
-      "points": 38.8,
+      "points": 40.4,
       "max": 65,
-      "percent": 59.7,
+      "percent": 62.2,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国农业发展集团有限公司",
-        "capYi": 62,
+        "capYi": 58,
         "mainRatio": 0.376,
         "mainItem": "化药",
         "profitYoy": -67.4,
         "priorProfitYoy": -77.7,
-        "boxHeight": 0.995,
-        "months": 35,
-        "position": 0.216,
-        "pAll": 27.9,
-        "p52": 12.2,
-        "volRatio": 0.59
+        "boxHeight": 0.65,
+        "months": 34,
+        "position": 0.162,
+        "pAll": 23.3,
+        "p52": 5.5,
+        "volRatio": 0.58
       }
     },
     "sz000819": {
@@ -2061,28 +2061,28 @@
         "focus": 6.7,
         "profit": 2,
         "consolidation": 4,
-        "bottom": 6.4,
-        "volume": 1.2
+        "bottom": 6.7,
+        "volume": 3.9
       },
-      "points": 36.9,
+      "points": 38.8,
       "max": 65,
-      "percent": 56.8,
+      "percent": 59.7,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "中国石油化工集团有限公司",
-        "capYi": 47,
+        "capYi": 45,
         "mainRatio": 0.52,
         "mainItem": "能源化工",
         "profitYoy": -199.2,
         "priorProfitYoy": -43.8,
         "boxHeight": 0.69,
-        "months": 13,
-        "position": 0.423,
-        "pAll": 55.4,
-        "p52": 22.5,
-        "volRatio": 0.89
+        "months": 14,
+        "position": 0.395,
+        "pAll": 51.7,
+        "p52": 21.3,
+        "volRatio": 1.53
       }
     },
     "sz002096": {
@@ -2092,28 +2092,28 @@
         "focus": 9.3,
         "profit": 5.5,
         "consolidation": 4,
-        "bottom": 7.9,
-        "volume": 1.3
+        "bottom": 7.3,
+        "volume": 1.1
       },
-      "points": 42.8,
+      "points": 42.1,
       "max": 65,
-      "percent": 65.8,
+      "percent": 64.8,
       "complete": true,
       "band": "mid",
       "metrics": {
         "ownerType": "central",
         "owner": "国务院国有资产监督管理委员会",
-        "capYi": 109,
+        "capYi": 117,
         "mainRatio": 0.777,
         "mainItem": "爆破服务业务",
         "profitYoy": 6.8,
         "priorProfitYoy": 7,
         "boxHeight": 0.655,
-        "months": 9,
-        "position": 0.251,
-        "pAll": 36.4,
-        "p52": 8,
-        "volRatio": 0.91
+        "months": 10,
+        "position": 0.325,
+        "pAll": 40.4,
+        "p52": 20.6,
+        "volRatio": 0.88
       }
     }
   }
